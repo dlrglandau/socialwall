@@ -3,4 +3,5 @@
 # Optional ein Bild aus docs/bilder/:  Titel | Text | bilder/datei.jpg
 #
 # Beispiel (das # am Anfang entfernen):
-# Neue Rettungsschwimmkurse | Anmeldung ab sofort über unsere Webseite.
+Neue Rettungsschwimmkurse | Anmeldung ab sofort über unsere Webseite.
+Einsatzteam sucht Nachwuchs | Interessierte können sich gerne bei der Leitung Einsatz melden - wir freuen uns auf euch.
