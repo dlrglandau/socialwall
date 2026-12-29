@@ -1,5 +1,5 @@
 {
- "generated": 1798567902,
+ "generated": 1798568669,
  "profileName": "",
  "profileUrl": "",
  "monitor": {
@@ -293,6 +293,15 @@
    "date": 1777304472
   }
  ],
- "announcements": [],
+ "announcements": [
+  {
+   "title": "Jahresauftaktfeier 2027",
+   "text": "Alle Mitglieder sind herzlich eingeladen.",
+   "date": 1798911000,
+   "allDay": false,
+   "location": "Vereinsheim",
+   "image": ""
+  }
+ ],
  "slides": []
 }
