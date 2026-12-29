@@ -1,0 +1,22 @@
+{
+ "generated": 1798562705,
+ "profileName": "",
+ "profileUrl": "",
+ "monitor": {
+  "headline": "DLRG Ortsgruppe Landau e.V.",
+  "logo": "bilder/logo-beispiel.png",
+  "qrImage": "",
+  "qrLabel": "Folge uns auf Instagram",
+  "slideDuration": 12,
+  "announcementEvery": 4,
+  "postsLimit": 20,
+  "presentationUrl": "",
+  "presentationDuration": 60,
+  "refreshMinutes": 10,
+  "reloadHours": 6,
+  "profileName": ""
+ },
+ "posts": [],
+ "announcements": [],
+ "slides": []
+}

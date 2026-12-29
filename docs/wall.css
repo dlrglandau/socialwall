@@ -1,0 +1,146 @@
+/* Social Media Wall – Webseite (wird im Shadow DOM geladen). Farben über CSS-Variablen anpassbar. */
+:host { display: block; }
+*, *::before, *::after { box-sizing: border-box; }
+img { max-width: 100%; }
+
+.sw-wall {
+    --sw-red: #e30613;
+    --sw-yellow: #ffed00;
+    --sw-ink: #1d1d1b;
+    --sw-muted: #6b6b6b;
+    --sw-card: #ffffff;
+    --sw-line: #e6e6e6;
+    --sw-radius: 10px;
+    --sw-gap: 1rem;
+    color: var(--sw-ink);
+}
+
+.sw-wall__head {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: var(--sw-gap);
+}
+
+.sw-wall__follow {
+    display: inline-flex;
+    align-items: center;
+    gap: .5em;
+    padding: .55em 1em;
+    border-radius: 999px;
+    background: var(--sw-red);
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background .15s ease;
+}
+.sw-wall__follow:hover,
+.sw-wall__follow:focus-visible { background: #b8050f; color: #fff; }
+
+.sw-icon { width: 1.25em; height: 1.25em; fill: none; stroke: currentColor; stroke-width: 2; }
+.sw-icon__dot { fill: currentColor; stroke: none; }
+
+.sw-wall__grid {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr));
+    gap: var(--sw-gap);
+}
+
+.sw-card { margin: 0; }
+
+.sw-card__link {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background: var(--sw-card);
+    border: 1px solid var(--sw-line);
+    border-radius: var(--sw-radius);
+    overflow: hidden;
+    color: inherit;
+    text-decoration: none;
+    transition: transform .15s ease, box-shadow .15s ease;
+}
+.sw-card__link:hover,
+.sw-card__link:focus-visible {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .12);
+}
+.sw-card__link:focus-visible { outline: 3px solid var(--sw-yellow); outline-offset: 2px; }
+
+.sw-card__media {
+    position: relative;
+    display: block;
+    aspect-ratio: 1 / 1;
+    background: #f2f2f2;
+}
+.sw-card__media img,
+.sw-card__media video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.sw-card__play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 3rem;
+    height: 3rem;
+    margin: -1.5rem 0 0 -1.5rem;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, .55);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+    padding-left: .2rem;
+}
+
+.sw-card__badge {
+    position: absolute;
+    left: .6rem;
+    bottom: .6rem;
+    max-width: calc(100% - 1.2rem);
+    padding: .2em .6em;
+    border-radius: 999px;
+    background: var(--sw-yellow);
+    color: var(--sw-ink);
+    font-size: .8rem;
+    font-weight: 700;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.sw-card__body {
+    display: block;
+    padding: .8rem .9rem 1rem;
+    font-size: .92rem;
+    line-height: 1.45;
+}
+.sw-card__date {
+    display: block;
+    color: var(--sw-muted);
+    font-size: .8rem;
+    margin-bottom: .3rem;
+}
+.sw-card__caption {
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    white-space: pre-line;
+}
+
+.sw-wall__empty { color: var(--sw-muted); }
+
+@media (prefers-reduced-motion: reduce) {
+    .sw-card__link { transition: none; }
+    .sw-card__link:hover { transform: none; }
+}

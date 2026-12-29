@@ -1,0 +1,6 @@
+# Allgemeine Ankündigungen für den Monitor (ohne festen Termin)
+# Eine Zeile pro Ankündigung:  Titel | Text
+# Optional ein Bild aus docs/bilder/:  Titel | Text | bilder/datei.jpg
+#
+# Beispiel (das # am Anfang entfernen):
+# Neue Rettungsschwimmkurse | Anmeldung ab sofort über unsere Webseite.

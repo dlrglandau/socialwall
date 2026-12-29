@@ -1,0 +1,8 @@
+# Termine für den Monitor (rechte Spalte "Nächste Termine" + eigene Folie)
+# Eine Zeile pro Termin:
+# Datum Uhrzeit | Titel | Ort | Text (Ort und Text dürfen leer bleiben)
+# Datum als TT.MM.JJJJ, Uhrzeit optional. Termine verschwinden 3 Stunden nach Beginn von selbst.
+#
+# Beispiele (das # am Anfang entfernen, damit sie gelten):
+# 15.01.2027 19:00 | Jahreshauptversammlung | Vereinsheim | Alle Mitglieder sind herzlich eingeladen.
+# 24.01.2027 | Winterschwimmen | Hallenbad Landau |

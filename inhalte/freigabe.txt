@@ -1,0 +1,8 @@
+# Freigabe von Instagram-Beiträgen
+#
+# Neue Hashtag-Beiträge fremder Nutzer stehen in inhalte/warteschlange.md.
+# Zum Freigeben die Zeile von dort hierher kopieren:
+#   frei: 17900000000000000
+# Um einen Beitrag (auch einen eigenen) auszublenden:
+#   aus: 17900000000000000
+#

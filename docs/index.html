@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>Social Media Wall – Übersicht</title>
+    <style>
+        body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: #1d1d1b; background: #f6f6f4; }
+        .wrap { max-width: 1100px; margin: 0 auto; padding: 32px 20px 60px; }
+        h1 { margin: 0 0 4px; font-size: 1.7rem; }
+        h2 { margin: 40px 0 12px; font-size: 1.15rem; }
+        p { line-height: 1.5; }
+        .box { background: #fff; border: 1px solid #e3e3e3; border-radius: 10px; padding: 16px; }
+        pre { margin: 0; white-space: pre-wrap; word-break: break-all; font-size: .88rem; background: #1d1d1b; color: #fff; padding: 14px; border-radius: 8px; }
+        button, .btn { display: inline-block; margin-top: 10px; padding: .55em 1em; border: 0; border-radius: 999px; background: #e30613; color: #fff; font: inherit; font-weight: 600; text-decoration: none; cursor: pointer; }
+        .muted { color: #6b6b6b; font-size: .92rem; }
+    </style>
+</head>
+<body>
+<div class="wrap">
+    <h1>Social Media Wall</h1>
+    <p class="muted" id="stand">Stand wird geladen …</p>
+
+    <h2>1. Code für das TYPO3-Element „Reines HTML“</h2>
+    <div class="box">
+        <pre id="snippet"></pre>
+        <button type="button" id="copy">Code kopieren</button>
+        <p class="muted">Optionen: <code>data-anzahl</code> (Zahl), <code>data-quelle</code> (alle / account / hashtag), <code>data-text</code> (ja / nein), <code>data-folgen</code> (ja / nein).</p>
+    </div>
+
+    <h2>2. Monitor im Vereinsheim</h2>
+    <p>Diese Adresse im Browser des Monitors (Fire-TV-Stick, Raspberry Pi oder iPad) als Startseite einstellen:</p>
+    <div class="box"><pre id="monitorUrl"></pre><a class="btn" id="monitorLink" target="_blank" rel="noopener">Monitor öffnen</a></div>
+
+    <h2>3. Vorschau</h2>
+    <div class="dlrg-socialwall" data-anzahl="8"></div>
+</div>
+<script>
+    (function () {
+        var base = location.href.replace(/[^\/]*(\?.*)?(#.*)?$/, '');
+        var code = '<div class="dlrg-socialwall" data-anzahl="12" data-quelle="alle" data-text="ja"></div>\n'
+            + '<script src="' + base + 'embed.js" defer><\/script>';
+        document.getElementById('snippet').textContent = code;
+        document.getElementById('monitorUrl').textContent = base + 'monitor.html';
+        document.getElementById('monitorLink').href = 'monitor.html';
+        document.getElementById('copy').addEventListener('click', function () {
+            navigator.clipboard.writeText(code).then(function () {
+                document.getElementById('copy').textContent = 'Kopiert ✓';
+            });
+        });
+        fetch('data.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (d) {
+            var t = new Date(d.generated * 1000).toLocaleString('de-DE');
+            document.getElementById('stand').textContent = 'Zuletzt geändert: ' + t + ' · ' + d.posts.length + ' Beiträge sichtbar · '
+                + d.announcements.length + ' Termine/Ankündigungen · ' + d.slides.length + ' Folien';
+        }).catch(function () {
+            document.getElementById('stand').textContent = 'Noch keine Daten – der erste Abruf läuft nach der Einrichtung automatisch.';
+        });
+    })();
+</script>
+<script src="embed.js" defer></script>
+</body>
+</html>

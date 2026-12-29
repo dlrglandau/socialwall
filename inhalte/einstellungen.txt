@@ -1,0 +1,33 @@
+# Einstellungen der Social Media Wall
+# Format: name = wert   (Zeilen mit # sind Kommentare)
+# Nach dem Speichern aktualisiert sich alles automatisch in 1–2 Minuten.
+
+# --- Instagram ---
+# Instagram-Name ohne @ und Profil-Link, z. B. profilName = meinverein / profilUrl = https://www.instagram.com/meinverein/
+profilName =
+profilUrl =
+# Hashtags kommagetrennt, ohne #, z. B. hashtags = dlrglandau,dlrgsuedpfalz. Meta erlaubt max. 30 verschiedene pro 7 Tage.
+hashtags =
+# ja = Hashtag-Beiträge fremder Nutzer sofort anzeigen, nein = erst nach Freigabe (empfohlen)
+hashtagsAutomatischFreigeben = nein
+# So viele Beiträge pro Quelle (Account / Hashtags) werden aufbewahrt
+beitraegeBehalten = 60
+
+# --- Monitor im Vereinsheim ---
+monitorTitel = DLRG Ortsgruppe Landau e.V.
+# Bilder liegen im Ordner docs/bilder/
+logo = bilder/logo-beispiel.png
+qrCode =
+qrText = Folge uns auf Instagram
+# Sekunden pro Beitrag / Folie
+anzeigedauer = 12
+# Nach wie vielen Instagram-Beiträgen eine Ankündigung kommt
+ankuendigungAlle = 4
+# So viele Instagram-Beiträge zeigt der Monitor
+monitorBeitraege = 20
+# Öffentlicher Einbettungslink einer Präsentation (optional, siehe Anleitung)
+praesentationUrl =
+praesentationDauer = 60
+# Daten neu laden (Minuten) und Seite komplett neu laden (Stunden)
+aktualisierenMinuten = 10
+neuLadenStunden = 6

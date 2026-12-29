@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>Instagram-Wall</title>
+    <style>
+        html, body { margin: 0; background: transparent; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+        body { padding: 2px; }
+    </style>
+</head>
+<body>
+<!-- Für die Einbindung per iframe. Optionen per URL, z. B. wall.html?anzahl=8&text=nein&quelle=account -->
+<div class="dlrg-socialwall" id="wall"></div>
+<script>
+    (function () {
+        var q = new URLSearchParams(location.search);
+        var w = document.getElementById('wall');
+        ['anzahl', 'quelle', 'text', 'folgen'].forEach(function (k) { if (q.get(k)) { w.dataset[k] = q.get(k); } });
+        // Höhe an die einbettende Seite melden (falls diese darauf hört)
+        new ResizeObserver(function () {
+            parent.postMessage({ dlrgSocialwallHeight: document.documentElement.scrollHeight }, '*');
+        }).observe(document.body);
+    })();
+</script>
+<script src="embed.js"></script>
+</body>
+</html>

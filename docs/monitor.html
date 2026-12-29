@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#111111">
+    <title>Monitor</title>
+    <link rel="stylesheet" href="monitor.css">
+</head>
+<body class="mon">
+<main class="mon__stage" id="stage" aria-live="polite">
+    <div class="mon__empty" id="empty">
+        <img id="emptyLogo" alt="" class="mon__empty-logo" hidden>
+        <p>Lade Inhalte …</p>
+    </div>
+    <div class="mon__progress" id="progress"></div>
+</main>
+
+<aside class="mon__side">
+    <div class="mon__brand">
+        <img id="logo" alt="Logo" class="mon__logo" hidden>
+        <div class="mon__headline" id="headline" hidden></div>
+    </div>
+
+    <div class="mon__clock">
+        <div class="mon__time" id="time">--:--</div>
+        <div class="mon__date" id="date"></div>
+    </div>
+
+    <section class="mon__events" id="events" hidden>
+        <h2 class="mon__events-title">Nächste Termine</h2>
+        <ul class="mon__events-list" id="eventsList"></ul>
+    </section>
+
+    <div class="mon__qr" id="qr" hidden>
+        <img id="qrImg" alt="QR-Code zum Instagram-Profil">
+        <div class="mon__qr-label" id="qrLabel"></div>
+    </div>
+    <span class="mon__status" id="status" title="Verbindungsstatus"></span>
+</aside>
+
+<script src="monitor.js"></script>
+</body>
+</html>
