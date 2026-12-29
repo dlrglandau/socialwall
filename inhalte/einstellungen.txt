@@ -16,7 +16,7 @@ beitraegeBehalten = 60
 # --- Monitor im Vereinsheim ---
 monitorTitel = DLRG Ortsgruppe Landau e.V.
 # Bilder liegen im Ordner docs/bilder/
-logo = bilder/logo-beispiel.png
+logo = bilder/Ortsgruppe_Landau.png
 qrCode =
 qrText = Folge uns auf Instagram
 # Sekunden pro Beitrag / Folie
