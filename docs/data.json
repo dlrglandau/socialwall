@@ -1,5 +1,5 @@
 {
- "generated": 1798568669,
+ "generated": 1798573123,
  "profileName": "",
  "profileUrl": "",
  "monitor": {
@@ -300,6 +300,22 @@
    "date": 1798911000,
    "allDay": false,
    "location": "Vereinsheim",
+   "image": ""
+  },
+  {
+   "title": "Neue Rettungsschwimmkurse",
+   "text": "Anmeldung ab sofort über unsere Webseite.",
+   "date": 0,
+   "allDay": false,
+   "location": "",
+   "image": ""
+  },
+  {
+   "title": "Einsatzteam sucht Nachwuchs",
+   "text": "Interessierte können sich gerne bei der Leitung Einsatz melden - wir freuen uns auf euch.",
+   "date": 0,
+   "allDay": false,
+   "location": "",
    "image": ""
   }
  ],
